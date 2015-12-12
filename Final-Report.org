@@ -9,7 +9,7 @@ Sanjay Nevrekar
 
 ** Background information
 
-       The majority our research for this project was focused on how the VGA monitor works. Some resources in which we found helpful were the DE2-115 User manual and the University of Toronto’s website information on how the VGA works. For more infomation on the the University of Toronto’s website click this link http://www.eecg.utoronto.ca/~jayar/ece241_06F/vga/. Both of these resources explained how the VGA uses a vertical and horizontal sync in order to display and image. Another useful resource that we found online which describes how the VGA works can be found by clicking this http://lslwww.epfl.ch/pages/teaching/cours_lsl/ca_es/VGA.pdf link. 
+       The majority our research for this project was focused on how the VGA monitor works. Some resources in which we found helpful were the DE2-115 User manual and the University of Toronto’s website information on how the VGA works. For more infomation on the the University of Toronto’s website click this link [[http://www.eecg.utoronto.ca/~jayar/ece241_06F/vga/]]. Both of these resources explained how the VGA uses a vertical and horizontal sync in order to display and image. Another useful resource that we found online which describes how the VGA works can be found by clicking this [[http://lslwww.epfl.ch/pages/teaching/cours_lsl/ca_es/VGA.pdf]] link. 
 
 ** V_SYNC and H_SYNC module
 
@@ -30,11 +30,10 @@ Sanjay Nevrekar
 ** References
 
 Information references:
-http://lslwww.epfl.ch/pages/teaching/cours_lsl/ca_es/VGA.pdf.
-http://www.eecg.utoronto.ca/~jayar/ece241_06F/vga/.
+[[http://lslwww.epfl.ch/pages/teaching/cours_lsl/ca_es/VGA.pdf.]]
+[[http://www.eecg.utoronto.ca/~jayar/ece241_06F/vga/.]]
 Previous 287 code reference:
-https://code.google.com/p/fpga-pong/source/browse/
-
+[[https://code.google.com/p/fpga-pong/source/browse/]]
 
 
 
