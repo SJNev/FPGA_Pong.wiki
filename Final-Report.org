@@ -3,23 +3,23 @@ Sanjay Nevrekar
 
 VGA PONG
 
-**Problem Description
+** Problem Description
 
 	For our ECE 287 desgin project, my partner and I decided to develop the classic arcade game pong and display it on a monitor. To do this we had to write verilog code to the DE2-115 board and interface it with the VGA port. Since neither me or my partner had any experience with a VGA before, we decided to attack this problem in a sequence of steps. First we had to get the VGA monitor to display some sort of color image. Once the VGA monitor was displaying an image, we started writing specific parameters for the game pieces and tried to draw them on the monitor. After our game pieces were drawn correctly, my partner and I worked on a way to control the movement of the paddles with the push buttons on the DE2-115 board. Once we could successfully move these paddles, development for the ball movement across the screen was our next task. If the either edge of the ball intersected with the paddles drawn, the ball would change direction. Finally, the functionality of a scorecard was implemented to the VGA monitor and we came up with our final project. 
 
-**Background information
+** Background information
 
        The majority our research for this project was focused on how the VGA monitor works. Some resources in which we found helpful were the DE2-115 User manual and the University of Toronto’s website information on how the VGA works. For more infomation on the the University of Toronto’s website click this link http://www.eecg.utoronto.ca/~jayar/ece241_06F/vga/. Both of these resources explained how the VGA uses a vertical and horizontal sync in order to display and image. Another useful resource that we found online which describes how the VGA works can be found by clicking this http://lslwww.epfl.ch/pages/teaching/cours_lsl/ca_es/VGA.pdf link. 
 
-**V_SYNC and H_SYNC module
+** V_SYNC and H_SYNC module
 
 	The H_SYNC module sets the horizontal scanning rate for the VGA and sends over the pixel information as well as a signal that is used to move to the next line. The V_SYNC sets the vertical scanning rate and signals to the monitor to move back up to the top of the screen. In both of these modules, we sent over a Xcount and Ycount. These two counts running at the same frequency allowed my partner and I to implement a coordinate system in which we used to draw the ball, paddle and scoreboard. In our top level module, we declared a combinational block which assigns a low value(signifying the color green) to the VGA display when either the paddle, ball, or score is given set parameters based on the X and Ycount. Reference: you can see specifics via comments on code that was referenced by clicking on our pong verilog file and reading the comments. This link can direct you to the website and verilog file which was referenced. https://code.google.com/p/fpga-pong/source/browse/ 
 
-**Color Module 
+** Color Module 
 
 	The basic function of this module was to assign a specific color to the game objects based on the VGA display that we assigned in our top level module. The variable name we gave our VGA display was “redDisp.” In the color module we declared one always block which stated, if redDisp was high, assign the color of red, else assign the color green. 
 
-**Top level module
+** Top level module
 
 	The top level module encapsulates our parameter declarations and the logic we used for our game and scoreboard. Each parameter declarations has a left right top and bottom which we used to identify the bounds of each object that we were drawing. We used previous knowledge we had on HEX display to help us define how we would display each player’s score. We used assignment statements in verilog to set the values for our push buttons and each HEX parameter (a-g). After each HEX parameter was assigned, an always block with a 50 Mhz clock was used to declare case statements for each player’s score. Once a player’s score exceeded 9, a rst_score signal would be set to high and our other sequential block declared would reset each player's score to 0 . The other sequential 50Mhz always block just mentioned uses a count to control the ball, paddle and and if statement to check if the score needs to be reset. 
 
@@ -27,7 +27,7 @@ VGA PONG
 
 	This module was generated via quartus by going through the IT catalog and filling out specific parameters. This module was key to successfully interfacing the 50Mhz clock of the DE2-115 board and the clock which would be used to draw images on our monitor. 
 
-**References
+** References
 
 Information references:
 http://lslwww.epfl.ch/pages/teaching/cours_lsl/ca_es/VGA.pdf.
