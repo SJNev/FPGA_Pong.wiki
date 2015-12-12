@@ -3,7 +3,7 @@ Sanjay Nevrekar
 
 VGA PONG
 
-**Problem Description **
+*Problem Description *
 
 	For our ECE 287 desgin project, my partner and I decided to develop the classic arcade game pong and display it on a monitor. To do this we had to write verilog code to the DE2-115 board and interface it with the VGA port. Since neither me or my partner had any experience with a VGA before, we decided to attack this problem in a sequence of steps. First we had to get the VGA monitor to display some sort of color image. Once the VGA monitor was displaying an image, we started writing specific parameters for the game pieces and tried to draw them on the monitor. After our game pieces were drawn correctly, my partner and I worked on a way to control the movement of the paddles with the push buttons on the DE2-115 board. Once we could successfully move these paddles, development for the ball movement across the screen was our next task. If the either edge of the ball intersected with the paddles drawn, the ball would change direction. Finally, the functionality of a scorecard was implemented to the VGA monitor and we came up with our final project. 
 
