@@ -13,7 +13,7 @@ Sanjay Nevrekar
 
 ** V_SYNC and H_SYNC module
 
-	The H_SYNC module sets the horizontal scanning rate for the VGA and sends over the pixel information as well as a signal that is used to move to the next line. The V_SYNC sets the vertical scanning rate and signals to the monitor to move back up to the top of the screen. In both of these modules, we sent over a Xcount and Ycount. These two counts running at the same frequency allowed my partner and I to implement a coordinate system in which we used to draw the ball, paddle and scoreboard. In our top level module, we declared a combinational block which assigns a low value(signifying the color green) to the VGA display when either the paddle, ball, or score is given set parameters based on the X and Ycount. Reference: you can see specifics via comments on code that was referenced by clicking on our pong verilog file and reading the comments. This link can direct you to the website and verilog file which was referenced. https://code.google.com/p/fpga-pong/source/browse/ 
+	The H_SYNC module sets the horizontal scanning rate for the VGA and sends over the pixel information as well as a signal that is used to move to the next line. The V_SYNC sets the vertical scanning rate and signals to the monitor to move back up to the top of the screen. In both of these modules, we sent over a Xcount and Ycount. These two counts running at the same frequency allowed my partner and I to implement a coordinate system in which we used to draw the ball, paddle and scoreboard. In our top level module, we declared a combinational block which assigns a low value(signifying the color green) to the VGA display when either the paddle, ball, or score is given set parameters based on the X and Ycount. Reference: you can see specifics via comments on code that was referenced by clicking on our pong verilog file and reading the comments. This link can direct you to the website and verilog file which was referenced. [[https://code.google.com/p/fpga-pong/source/browse/]] 
 
 ** Color Module 
 
@@ -32,6 +32,7 @@ Sanjay Nevrekar
 Information references:
 [[http://lslwww.epfl.ch/pages/teaching/cours_lsl/ca_es/VGA.pdf.]]
 [[http://www.eecg.utoronto.ca/~jayar/ece241_06F/vga/.]]
+
 Previous 287 code reference:
 [[https://code.google.com/p/fpga-pong/source/browse/]]
 
