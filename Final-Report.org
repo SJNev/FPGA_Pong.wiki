@@ -1,7 +1,7 @@
 Eric Dooley 
 Sanjay Nevrekar 
 
-VGA PONG
+* VGA PONG
 
 ** Problem Description
 
