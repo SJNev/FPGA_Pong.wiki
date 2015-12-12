@@ -23,9 +23,9 @@ Sanjay Nevrekar
 
 	The top level module encapsulates our parameter declarations and the logic we used for our game and scoreboard. Each parameter declarations has a left right top and bottom which we used to identify the bounds of each object that we were drawing. We used previous knowledge we had on HEX display to help us define how we would display each player’s score. We used assignment statements in verilog to set the values for our push buttons and each HEX parameter (a-g). After each HEX parameter was assigned, an always block with a 50 Mhz clock was used to declare case statements for each player’s score. Once a player’s score exceeded 9, a rst_score signal would be set to high and our other sequential block declared would reset each player's score to 0 . The other sequential 50Mhz always block just mentioned uses a count to control the ball, paddle and and if statement to check if the score needs to be reset. 
 
-**Clock 108 Module
+** Clock 108 Module
 
-	This module was generated via quartus by going through the IT catalog and filling out specific parameters. This module was key to successfully interfacing the 50Mhz clock of the DE2-115 board and the clock which would be used to draw images on our monitor. 
+	This module was generated via Quartus by going through the IT catalog and filling out specific parameters. This module was key to successfully interfacing the 50Mhz clock of the DE2-115 board and the clock which would be used to draw images on our monitor. 
 
 ** References
 
